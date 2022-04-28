@@ -3,7 +3,7 @@
   * [Diferenças significativas das versões mais atuais do .Net e .Net Core](https://github.com/alcavalcanti/never-fail-again/wiki/Diferen%C3%A7as-significativas-das-vers%C3%B5es-mais-atuais-do-.Net-e-.Net-Core)
   * [Modificadores de métodos](https://github.com/alcavalcanti/never-fail-again/wiki/Modificadores-de-m%C3%A9todos)
   * [Assemblies](https://github.com/alcavalcanti/never-fail-again/wiki/O-que-%C3%A9-um-Assembly)
-  * [Diferença entre interface e classe abstrata]()
+  * [Diferença entre interface e classe abstrata](https://github.com/alcavalcanti/never-fail-again/wiki/Diferen%C3%A7as-entre-interface-e-classe-abstrata)
     * [Classe abstrata]()
     * [Interface]()
       * [Vantagens do uso de interfaces]()
