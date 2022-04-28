@@ -1,0 +1,1 @@
+é criada uma única instância para todas as requisições. Em outras palavras, é criada uma instância a primeira vez que é solicitada e todas as vezes seguintes a mesma instância é usada (design pattern singleton);
