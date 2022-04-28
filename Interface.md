@@ -1,0 +1,1 @@
+Uma interface, no paradigma da orientação a objetos, é um tipo de classe que contém apenas as assinaturas de métodos, propriedades, eventos e indexadores. A implementação dos membros é feita por uma classe concreta ou struct que implementa a interface.
