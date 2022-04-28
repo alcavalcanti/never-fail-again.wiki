@@ -1,0 +1,1 @@
+Sempre é criada uma instância cada vez que for necessário, independente da requisição, basicamente new XXX cada vez que for necessário.
