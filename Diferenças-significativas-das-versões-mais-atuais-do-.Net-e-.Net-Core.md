@@ -1,0 +1,1 @@
+Basicamente é o suficiente informar que as versões mais atuais dos dois frameworks trouxeram como ganho mais significativo a possibilidade de portabilidade e atualmente rodam nas três principais plataformas de sistema operacional do mercado, Windows, MacOS e Linux, o que não acontecia anteriormente (a disponibilidade se limitava ao Windows).
